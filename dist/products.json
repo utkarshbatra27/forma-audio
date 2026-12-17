@@ -1,0 +1,50 @@
+[
+  {
+    "id": 0,
+    "name": "Studio One",
+    "type": "Bookshelf",
+    "color": "Sand",
+    "price": 12999,
+    "spec": "60 W · Bluetooth 5.3 · RCA input"
+  },
+  {
+    "id": 1,
+    "name": "Cube Mini",
+    "type": "Portable",
+    "color": "Tangerine",
+    "price": 4999,
+    "spec": "20 W · USB-C · 16-hour battery"
+  },
+  {
+    "id": 2,
+    "name": "Tower S",
+    "type": "Floorstanding",
+    "color": "Graphite",
+    "price": 25999,
+    "spec": "120 W · Dual drivers · Optical input"
+  },
+  {
+    "id": 3,
+    "name": "Field Radio",
+    "type": "Portable",
+    "color": "Sage",
+    "price": 7999,
+    "spec": "40 W · FM radio · 12-hour battery"
+  },
+  {
+    "id": 4,
+    "name": "Studio Oak",
+    "type": "Bookshelf",
+    "color": "Walnut",
+    "price": 14999,
+    "spec": "80 W · Bluetooth 5.3 · RCA input"
+  },
+  {
+    "id": 5,
+    "name": "Field Air",
+    "type": "Portable",
+    "color": "Chalk",
+    "price": 8999,
+    "spec": "40 W · Wi-Fi · 14-hour battery"
+  }
+]

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Forma — Audio Store</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <a href="#" class="logo"
+        ><svg viewBox="0 0 36 32" stroke-width="4" stroke-linecap="round">
+          <path d="M3 13v6M10 7v18M17 3v26M24 8v16M31 13v6" /></svg
+        >forma</a
+      >
+      <nav>
+        <a href="#shop">Shop</a><button onclick="orders()">Orders</button>
+      </nav>
+      <div class="tools">
+        <button
+          aria-label="Search"
+          onclick="searchPanel()"
+          data-icon="search"
+        ></button
+        ><button
+          aria-label="Wishlist"
+          onclick="saved()"
+          data-icon="heart"
+        ></button
+        ><button aria-label="Shopping bag" onclick="bag()">
+          <span data-icon="bag"></span><b id="count">0</b>
+        </button>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="copy">
+          <small><i></i> THE STUDIO SERIES</small>
+          <h1>Sound in<br />pure form.</h1>
+          <p>Room-filling audio. Minimal design.</p>
+          <button class="dark" onclick="detail(0)">
+            Explore Studio One <span>↗</span>
+          </button>
+        </div>
+        <div class="art">
+          <img src="0.png" alt="" /><img
+            src="0.png"
+            alt="Studio One speakers in sand"
+          />
+        </div>
+      </section>
+      <section id="shop">
+        <div class="row">
+          <h2>Shop speakers</h2>
+          <select aria-label="Sort products" id="sort">
+            <option>Featured</option>
+            <option>Price low to high</option>
+            <option>Price high to low</option>
+          </select>
+        </div>
+        <div id="tabs"></div>
+        <div id="grid"></div>
+      </section>
+    </main>
+    <footer>
+      Forma Audio &nbsp; / &nbsp; Demo store · No real payments or deliveries
+      <button onclick="orders()">Order history</button>
+    </footer>
+    <dialog id="panel">
+      <button class="close" aria-label="Close" onclick="panel.close()">
+        ×
+      </button>
+      <article id="content"></article>
+    </dialog>
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
